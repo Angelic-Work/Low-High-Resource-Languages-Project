@@ -49,7 +49,7 @@ The datasets are small and come from two genres (religious text and dancehall/re
 ## Repository Contents
 
 - [`Ling_Final_Project___A_McPherson.pdf`](./Ling_Final_Project___A_McPherson.pdf): paper on the constituency parsing portion
-- [`Analyzing_NLP_model_performance_on_high-resource_and_low-resource_language_pairs.pdf`](./Analyzing_NLP_model_performance_on_high-resource_and_low-resource_language_pairs.pdf): presentation slides covering the POS tagging and dependency parsing portions
+- [`Analyzing NLP model performance on high-resource and low-resource language pairs.pdf`](./Analyzing%20NLP%20model%20performance%20on%20high-resource%20and%20low-resource%20language%20pairs.pdf): presentation slides covering the POS tagging and dependency parsing portions
 
 The code is not included yet. It is being cleaned up and may be added later.
 
